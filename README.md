@@ -99,8 +99,6 @@
 | [Automated Excel Encoder](https://github.com/MechaNeil/Automated_Excel_encoder) | Extracts and normalizes credit-application fields, then fills an existing Excel template while preserving its layout. | Python, FastAPI, OpenPyXL, Docker |
 | [Boarding House Management System](https://github.com/MechaNeil/mn-bhms) | Helps manage tenants, rooms, rent payments, and operational reports for boarding houses. | PHP, Laravel, Livewire |
 
-> Replace these examples with your actual projects and link each project title to its repository.
-
 ## 📊 GitHub Overview
 
 <p align="center">
