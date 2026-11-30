@@ -112,6 +112,40 @@
   <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MechaNeil&theme=github_dark" alt="GitHub Contribution Summary">
 </p>
 
+## 🏆 Git Profile Trophies
+<div align=center>
+
+[![trophy](https://github-trophies.vercel.app/?username=MechaNeil&no-bg=true&no-frame=true&theme=darkhub)](https://github.com/lucthienphong1120/github-trophies)
+</div>
+
+<br>
+
+### ✍️ Random Dev Quote 
+
+<p align="center">
+  <img alt="Coding" width="350" src="https://user-images.githubusercontent.com/74038190/216655846-93807a43-d6e8-448a-bf19-799b5e8c1c0a.gif">
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=radical">
+</p>
+
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## 🐍 A Snake Eating my Contributions Graph
+
+<p align="center">
+	<picture>
+		  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake-dark.svg">
+		  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake.svg">
+		  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake.svg">
+	</picture>
+</p>
+<div align="center">
+   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true&section=footer /> 
+</div>
+
 ---
 
 <p align="center">
