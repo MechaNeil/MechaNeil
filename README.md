@@ -71,7 +71,7 @@
 
 <td width="33%" valign="top">
 
-## ⚡ Frameworks & Libraries
+## ⚡ Frameworks
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
