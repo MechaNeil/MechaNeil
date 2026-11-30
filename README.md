@@ -95,9 +95,9 @@
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Project 1** | Briefly describe the problem your project solves. | PHP, MySQL |
-| **Project 2** | Describe a key feature or technical challenge. | Python, AI |
-| **Project 3** | Highlight another application or development project. | JavaScript, REST API |
+| [Federated Employability Prediction System](https://github.com/MechaNeil/Employability_Prediction_System) | Coordinates local employability-model training and aggregation while keeping each node’s training data local. | Python, FastAPI, scikit-learn, Docker Compose |
+| [Automated Excel Encoder](https://github.com/MechaNeil/Automated_Excel_encoder) | Extracts and normalizes credit-application fields, then fills an existing Excel template while preserving its layout. | Python, FastAPI, OpenPyXL, Docker |
+| [Boarding House Management System](https://github.com/MechaNeil/mn-bhms) | Helps manage tenants, rooms, rent payments, and operational reports for boarding houses. | PHP, Laravel, Livewire |
 
 > Replace these examples with your actual projects and link each project title to its repository.
 
