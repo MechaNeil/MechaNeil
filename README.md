@@ -22,8 +22,6 @@
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 
 
-<br>
-
 - I love using Software as a solution for every `Problem`.
 - I'm currently researching `AI Technologies`.
 - I’m a `Computer Science` graduate.
@@ -31,7 +29,7 @@
 - Always `learning new things`.
 
 
-# Connect With Me
+# 🤝 Connect With Me:
 
 [![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mntteves@gmail.com)
 
