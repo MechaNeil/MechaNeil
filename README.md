@@ -1,3 +1,4 @@
+
 <p align="center">
   <img 
     src="https://github.com/user-attachments/assets/30e6d1bc-3530-40af-84dc-02b4fc463e88" 
@@ -28,7 +29,9 @@
 </div>
 
 
-## 🧩 Technical Capabilities
+<h2> <img width="50" height="50" alt="229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67" src="https://github.com/user-attachments/assets/574ae406-2266-4499-9b9b-ccfc01ec1152" /> Technical Capabilities 
+</h2>
+
 
 <table>
 <tr>
