@@ -146,6 +146,7 @@ Featured Projects
   src="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake.svg"
   width="83%">
 </picture>
+	<img width="80%" src="https://github-trophies.vercel.app/?username=MechaNeil&no-bg=true&no-frame=true&theme=darkhub" alt="GitHub Trophies">
 </p>
 
 <br>
