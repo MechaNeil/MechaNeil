@@ -1,4 +1,3 @@
-<img width="473" height="441" alt="241763895-fa83eeb9-f4e2-4d85-93f0-688af11babf8" src="https://github.com/user-attachments/assets/6b9ae588-49fb-4a8f-9b15-1a68bc7ef9c3" />
 <p align="center">
   <img 
     src="https://github.com/user-attachments/assets/30e6d1bc-3530-40af-84dc-02b4fc463e88" 
