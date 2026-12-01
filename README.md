@@ -46,7 +46,7 @@ Programming</h3>
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-06B6D4?style=flat-square&logo=css&logoColor=white)
 
 </td>
 <td width="33%" valign="top">
@@ -69,6 +69,7 @@ Programming</h3>
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 </td>
 </tr>
@@ -134,18 +135,18 @@ Featured Projects
 </h2>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MechaNeil&theme=github_dark" alt="GitHub Statistics">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MechaNeil&theme=github_dark" alt="Most Used Languages">
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MechaNeil&theme=github_dark" alt="GitHub Statistics">
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MechaNeil&theme=github_dark" alt="Most Used Languages">
+	<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MechaNeil&theme=github_dark" alt="GitHub Contribution Summary">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake.svg">
+<img
+  alt="github contribution grid snake animation"
+  src="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake.svg"
+  width="83%">
+</picture>
 </p>
-
-<p align="center">
-  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MechaNeil&theme=github_dark" alt="GitHub Contribution Summary">
-</p>
-
-<div align=center>
-
-[![trophy](https://github-trophies.vercel.app/?username=MechaNeil&no-bg=true&no-frame=true&theme=darkhub)](https://github.com/lucthienphong1120/github-trophies)
-</div>
 
 <br>
 
@@ -154,28 +155,8 @@ Featured Projects
 </h2>
 
 <p align="center">
-
+<br>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical">
+<img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true&section=footer /> 
 </p>
 
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-## 🐍 A Snake Eating my Contributions Graph
-
-<p align="center">
-	<picture>
-		  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake-dark.svg">
-		  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake.svg">
-		  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MechaNeil/MechaNeil/output/github-contribution-grid-snake.svg">
-	</picture>
-</p>
-<div align="center">
-   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true&section=footer /> 
-</div>
-
----
-
-<p align="center">
-  <b>Always learning. Always building. Always improving.</b>
-</p>
