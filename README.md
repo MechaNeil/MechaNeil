@@ -1,4 +1,4 @@
-
+<img width="473" height="441" alt="241763895-fa83eeb9-f4e2-4d85-93f0-688af11babf8" src="https://github.com/user-attachments/assets/6b9ae588-49fb-4a8f-9b15-1a68bc7ef9c3" />
 <p align="center">
   <img 
     src="https://github.com/user-attachments/assets/30e6d1bc-3530-40af-84dc-02b4fc463e88" 
@@ -74,7 +74,12 @@
 
 <td width="33%" valign="top">
 
-## ⚡ Frameworks & Libraries
+
+
+<h2>
+<img width="50" height="50" alt="241763895-fa83eeb9-f4e2-4d85-93f0-688af11babf8" src="https://github.com/user-attachments/assets/1344e629-41f2-408b-8240-7a9d0b83bbfe" /> Frameworks & Libraries
+</h2>
+
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
@@ -84,7 +89,8 @@
 
 </td>
 
-## 🚀 Currently Learning
+<h2> <img width="50" height="50" alt="243078651-2c0eef4b-7b75-42bd-9722-4bea97a2d532" src="https://github.com/user-attachments/assets/ef5d9890-e5de-42a8-8aa1-9c54b9ae433a" />
+Currently Learning </h2> 
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
@@ -94,7 +100,10 @@
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
-## 📌 Featured Projects
+<h2> <img width="50" height="50" alt="235223599-0eadbd7c-c916-4f24-af9d-9242730e6172" src="https://github.com/user-attachments/assets/22451993-2a11-4823-becc-b0678d724282" /> 
+Featured Projects
+</h2>
+
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -102,7 +111,10 @@
 | [Automated Excel Encoder](https://github.com/MechaNeil/Automated_Excel_encoder) | Extracts and normalizes credit-application fields, then fills an existing Excel template while preserving its layout. | Python, FastAPI, OpenPyXL, Docker |
 | [Boarding House Management System](https://github.com/MechaNeil/mn-bhms) | Helps manage tenants, rooms, rent payments, and operational reports for boarding houses. | PHP, Laravel, Livewire |
 
-## 📊 GitHub Overview
+
+<h2>
+	<img width="50" height="50" alt="238201075-34376b0e-4ae2-4278-9d3d-82e8016a87d6" src="https://github.com/user-attachments/assets/1b09d987-ce3b-4d33-84ab-737d87bbb84a" /> GitHub Overview
+</h2>
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MechaNeil&theme=github_dark" alt="GitHub Statistics">
